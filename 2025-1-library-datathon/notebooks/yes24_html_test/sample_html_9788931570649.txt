@@ -1,0 +1,5 @@
+<div class="noData" id="yRGoodsNoData" style="">
+ <p class="txt_tit">
+  최근 본 상품이 없습니다.
+ </p>
+</div>

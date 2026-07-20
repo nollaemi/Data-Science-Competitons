@@ -1,0 +1,47 @@
+<div class="noData schData">
+ <p class="txt_tit">
+  "
+  <strong class="txC_blue">
+   9791155222010
+  </strong>
+  "에
+  <br/>
+  대한 검색결과가 없습니다.
+ </p>
+ <ul class="yesAlertLi">
+  <li>
+   <em class="bl_chk bgYUI">
+   </em>
+   띄어쓰기를 한번 더 확인하고 검색해 주세요.
+  </li>
+  <li>
+   <em class="bl_chk bgYUI">
+   </em>
+   검색어의 철자가 정확한지 확인해 주세요.
+  </li>
+  <li>
+   <em class="bl_chk bgYUI">
+   </em>
+   다른 검색어로 재검색을 해주세요.
+  </li>
+  <li>
+   <em class="bl_chk bgYUI">
+   </em>
+   특수문자는 제외하는 것이 좋습니다.
+  </li>
+ </ul>
+ <p class="noData_cmt none">
+  찾으시는 상품이 없으시다면
+  <br/>
+  미등록 상품 신청하기를 이용해 보세요.
+ </p>
+ <div class="btn_area">
+  <a class="btnC m_size w_150" href="/Mall/Help/CS/Apply">
+   <span class="bWrap">
+    <em class="txt">
+     미등록 상품 신청하기
+    </em>
+   </span>
+  </a>
+ </div>
+</div>
